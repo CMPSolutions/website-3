@@ -28,19 +28,19 @@ const ComplianceManagement = () => {
             <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-16 h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
               <Shield className="w-8 h-8" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
               Compliance<br />
               <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Management</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
               Ensure full compliance with Australian immigration laws and maintain your sponsorship obligations with our expert guidance.
             </p>
           </div>
 
           {/* Compliance Areas */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl mb-16 border border-gray-100">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Key Compliance Areas</h2>
-            <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4 md:mb-6">Key Compliance Areas</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div className="border-l-4 border-blue-500 pl-4">
                 <h3 className="font-bold mb-2">Sponsor Obligations</h3>
                 <p className="text-gray-600 text-sm mb-2">Maintain approved sponsor status and meet ongoing requirements</p>

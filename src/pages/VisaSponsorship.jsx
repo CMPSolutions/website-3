@@ -30,19 +30,19 @@ const VisaSponsorship = () => {
             <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-16 h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
               <FileCheck className="w-8 h-8" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
               Visa Sponsorship<br />
               <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Services</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
               Navigate the complex world of Australian visa sponsorship with expert guidance and full compliance assurance.
             </p>
           </div>
 
           {/* Visa Types */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl mb-16 border border-gray-100">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Visa Pathways We Handle</h2>
-            <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4 md:mb-6">Visa Pathways We Handle</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div className="border rounded-lg p-6">
                 <h3 className="font-bold text-blue-600 mb-3">Temporary Skill Shortage (TSS) Visa (Subclass 482)</h3>
                 <p className="text-gray-600 mb-3">For skilled workers in occupations on the skilled occupation list</p>
@@ -85,8 +85,8 @@ const VisaSponsorship = () => {
           </div>
 
           {/* Our Process */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl mb-16 border border-gray-100">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Our Sponsorship Process</h2>
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4 md:mb-6">Our Sponsorship Process</h2>
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="bg-blue-100 w-8 h-8 rounded-full flex items-center justify-center text-blue-600 font-bold mr-4 flex-shrink-0">1</div>
@@ -120,9 +120,9 @@ const VisaSponsorship = () => {
           </div>
 
           {/* Requirements */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl mb-16 border border-gray-100">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Key Requirements</h2>
-            <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4 md:mb-6">Key Requirements</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div>
                 <h3 className="font-semibold mb-3 text-blue-600">For Employers</h3>
                 <ul className="space-y-2">

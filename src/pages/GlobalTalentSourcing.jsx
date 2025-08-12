@@ -30,17 +30,17 @@ const GlobalTalentSourcing = () => {
             <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-16 h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
               <Users className="w-8 h-8" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
               Global Talent<br />
               <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Sourcing</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
               Access pre-vetted international professionals across all industries with skills that match your needs.
             </p>
           </div>
 
           {/* Services Cards */}
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-16">
             <div className="bg-white rounded-xl p-6 shadow-lg border border-gray-100">
               <div className="bg-blue-600 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                 <Search className="w-6 h-6 text-white" />
@@ -109,7 +109,7 @@ const GlobalTalentSourcing = () => {
           </div>
 
           {/* Process Section */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl mb-16 border border-gray-100">
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
             <div className="text-center mb-8">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
                 Our Sourcing<br />
@@ -152,7 +152,7 @@ const GlobalTalentSourcing = () => {
           </div>
 
           {/* Industry Focus */}
-          <div className="grid md:grid-cols-2 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-16">
             <div className="bg-white rounded-xl p-6 shadow-lg border border-gray-100">
               <div className="bg-blue-600 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                 <Target className="w-6 h-6 text-white" />

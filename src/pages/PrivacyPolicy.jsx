@@ -28,16 +28,16 @@ const PrivacyPolicy = () => {
             <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-16 h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
               <Shield className="w-8 h-8" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
               Privacy<br />
               <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Policy</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
               How we collect, use, and protect your personal information.
             </p>
           </div>
 
-          <div className="bg-white rounded-2xl p-8 shadow-xl border border-gray-100 mb-16">
+          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl border border-gray-100 mb-16">
             <div className="prose max-w-none">
               <p className="text-gray-600 mb-6">
                 <strong>Effective Date:</strong> August 10, 2025<br />
