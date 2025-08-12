@@ -6,16 +6,16 @@ const EmployerGuide = () => {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-teal-50">
       {/* Header */}
       <header className="bg-white/80 backdrop-blur-lg shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
-              <button onClick={() => window.location.hash = ''} className="text-gray-700 hover:text-blue-600 transition-colors flex items-center">
-                <ArrowLeft className="w-5 h-5 mr-2" />
-                Back to Home
+              <button onClick={() => window.location.hash = ''} className="text-gray-700 hover:text-blue-600 transition-colors flex items-center px-3 py-2">
+                <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+                <span className="text-sm sm:text-base">Back to Home</span>
               </button>
             </div>
             <div className="flex items-center">
-              <span className="text-lg sm:text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">
+              <span className="text-base sm:text-lg lg:text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">
                 F & B Services Australia
               </span>
             </div>
@@ -24,23 +24,23 @@ const EmployerGuide = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-16 h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-6">
-              <FileText className="w-8 h-8" />
+      <section className="pt-24 pb-12 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20">
+        <div className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+          <div className="text-center mb-8 sm:mb-12 lg:mb-16">
+            <div className="bg-gradient-to-r from-blue-600 to-teal-600 w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-xl flex items-center justify-center text-white mx-auto mb-4 sm:mb-6">
+              <FileText className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />
             </div>
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               Employer's Guide to<br />
               <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">Sponsoring International Workers</span>
             </h1>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
               Everything you need to know about sponsoring skilled international workers in Australia in 2025.
             </p>
           </div>
 
           {/* Key Facts Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-16">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 mb-12 sm:mb-16 lg:mb-20">
             <div className="bg-white rounded-xl p-6 shadow-lg border border-gray-100 text-center">
               <div className="bg-blue-600 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
                 <DollarSign className="w-6 h-6 text-white" />
@@ -79,7 +79,7 @@ const EmployerGuide = () => {
           </div>
 
           {/* Step-by-Step Process */}
-          <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl mb-16 border border-gray-100">
+          <div className="bg-white rounded-2xl p-6 md:p-8 lg:p-10 shadow-xl mb-12 sm:mb-16 lg:mb-20 border border-gray-100">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
                 Step-by-Step<br />
@@ -88,7 +88,7 @@ const EmployerGuide = () => {
               <p className="text-xl text-gray-600">Your complete roadmap to sponsoring international workers</p>
             </div>
             
-            <div className="space-y-8">
+            <div className="space-y-10 sm:space-y-12">
               {/* Step 1 */}
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-100">
                 <div className="flex items-start">
@@ -208,7 +208,7 @@ const EmployerGuide = () => {
           </div>
 
           {/* Occupation Lists */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 lg:gap-12 mb-12 sm:mb-16 lg:mb-20">
             <div className="bg-white rounded-xl p-6 shadow-lg border border-gray-100">
               <div className="bg-blue-600 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                 <Clock className="w-6 h-6 text-white" />
@@ -280,7 +280,7 @@ const EmployerGuide = () => {
           <div className="text-center">
             <a 
               href="mailto:fandbservicesau@gmail.com?subject=Employer%20Guide%20-%20Need%20Sponsorship%20Assistance"
-              className="bg-gradient-to-r from-blue-600 to-teal-600 text-white px-8 py-4 rounded-full hover:shadow-xl transform hover:scale-105 transition-all duration-300 inline-flex items-center text-lg font-semibold"
+              className="inline-flex items-center bg-gradient-to-r from-blue-600 to-teal-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full hover:shadow-xl transform hover:scale-105 transition-all duration-300 font-semibold text-base sm:text-lg"
             >
               Get Expert Sponsorship Assistance
             </a>
